@@ -70,7 +70,7 @@
   const nav=document.querySelector('.main > .topbar .topbar-actions');
   if(nav){const b=entryButton('replay-coach-launch-trigger','▣ Replay Coach','replay-coach-top-entry');nav.insertBefore(b,nav.querySelector('.icon-btn')||null);}
   function mountFlow(){const role=document.getElementById('launch-role-step');if(role && !document.getElementById('replay-coach-role-entry')){const b=entryButton('replay-coach-role-entry','Review a game replay','replay-coach-flow-entry');role.append(b);}const hero=document.getElementById('hero-detail');if(hero && hero.querySelector('#goal-picker') && !hero.querySelector('#replay-coach-hero-entry')){const b=entryButton('replay-coach-hero-entry','▣ Review my gameplay','replay-coach-flow-entry');hero.querySelector('#goal-picker').insertAdjacentElement('afterend',b);}}
-  const heroRoot=document.getElementById('hero-detail');if(heroRoot)new MutationObserver(mountFlow).observe(heroRoot,{childList:true,subtree:true});mountFlow();
+  const heroRoot=document.getElementById('hero-detail');if(heroRoot)new MutationObserver(mountFlow).observe(heroRoot,{childList:true});mountFlow();
   file.addEventListener('change',()=>{ validation.textContent=''; const next=file.files?.[0];if(state.url)URL.revokeObjectURL(state.url);state.url=null;video.removeAttribute('src');video.load();state.file=null;preview.hidden=true;
     if(!next){status.textContent='No video selected. You can also review using a code and timestamps.';return;}
     const extension=next.name.split('.').pop()?.toLowerCase();if(!['mp4','webm','mov'].includes(extension||'') || !(next.type.startsWith('video/')||next.type==='')){status.textContent='Unsupported file. Choose an MP4, WebM, or MOV video.';file.value='';return;}
