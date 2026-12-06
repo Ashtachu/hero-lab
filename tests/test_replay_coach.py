@@ -273,7 +273,7 @@ class ReplayCoachTests(unittest.TestCase):
         page.locator('[data-launch-role="Support"]').click()
         page.locator('#launch-hero-search').fill('Mizuki')
         page.locator('[data-launch-hero="Mizuki"]').click()
-        heroButton=page.locator('#replay-coach-hero-entry')
+        heroButton=page.locator('#replay-coach-launch-trigger')
         self.assertTrue(heroButton.is_visible())
         heroButton.click()
         self.assertEqual(page.locator('#replay-coach-hero').input_value(),'Mizuki')
