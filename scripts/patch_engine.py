@@ -238,6 +238,11 @@ def write_site(db):
         updated=updated.replace('</head>', '<link id="team-pick-styles" rel="stylesheet" href="./team-pick.css">\n</head>', 1)
     if 'id="team-pick-script"' not in updated:
         updated=updated.replace('</body>', '<script id="team-pick-script" src="./team-pick.js" defer></script>\n</body>', 1)
+    # Private guided replay review UI must survive every automatic patch rebuild.
+    if 'id="replay-coach-styles"' not in updated:
+        updated=updated.replace('</head>', '<link id="replay-coach-styles" rel="stylesheet" href="./replay-coach.css">\n</head>', 1)
+    if 'id="replay-coach-script"' not in updated:
+        updated=updated.replace('</body>', '<script id="replay-coach-script" src="./replay-coach.js" defer></script>\n</body>', 1)
     path.write_text(updated)
 
 def main():

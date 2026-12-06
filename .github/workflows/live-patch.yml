@@ -60,10 +60,16 @@ jobs:
           test -s site/team-pick.css
           grep -q 'id="team-pick-styles"' site/index.html
           grep -q 'id="team-pick-script"' site/index.html
+          node --check site/replay-coach.js
+          test -s site/replay-coach.css
+          grep -q 'id="replay-coach-styles"' site/index.html
+          grep -q 'id="replay-coach-script"' site/index.html
       - name: Install Chromium for regression tests
         run: python -m playwright install --with-deps chromium
       - name: Desktop and mobile browser regression gate
         run: python -m unittest discover -s tests -p 'test_browser_flows.py' -v
+      - name: Desktop and mobile replay coach upload and feedback tests
+        run: python -m unittest discover -s tests -p 'test_replay_coach.py' -v
       - name: Count new changes
         id: events
         shell: bash
