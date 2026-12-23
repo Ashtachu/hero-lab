@@ -336,6 +336,19 @@
     },
     {
       "patch_date": "2026-12-08",
+      "hero": "Wrecking Ball",
+      "ability": null,
+      "text": "Cooldown reduced from 10 to 8 seconds.",
+      "game_mode": "standard",
+      "status": "parsed_pending_validation",
+      "metric": "Cooldown",
+      "old_value": 10.0,
+      "new_value": 8.0,
+      "id": "fddad70176e5f6fd",
+      "validation_reason": "Not safe for direct stat mapping; requires manual review"
+    },
+    {
+      "patch_date": "2026-12-08",
       "hero": "Shion",
       "ability": null,
       "text": "Damage per shot reduced from 10 to 9.",
@@ -588,6 +601,19 @@
       "old_value": 165.0,
       "new_value": 140.0,
       "id": "f049fd6bf0865611",
+      "validation_reason": "Not safe for direct stat mapping; requires manual review"
+    },
+    {
+      "patch_date": "2026-12-08",
+      "hero": "Wrecking Ball",
+      "ability": null,
+      "text": "Duration decreased from 7 to 6 seconds.",
+      "game_mode": "standard",
+      "status": "parsed_pending_validation",
+      "metric": "Duration",
+      "old_value": 7.0,
+      "new_value": 6.0,
+      "id": "eff57d5153df8434",
       "validation_reason": "Not safe for direct stat mapping; requires manual review"
     },
     {
@@ -1223,6 +1249,19 @@
     },
     {
       "patch_date": "2026-12-08",
+      "hero": "Anran",
+      "ability": null,
+      "text": "Minimum explosion damage decreased from 90 to 65.",
+      "game_mode": "standard",
+      "status": "parsed_pending_validation",
+      "metric": "Minimum explosion damage",
+      "old_value": 90.0,
+      "new_value": 65.0,
+      "id": "c45765e4fce062cc",
+      "validation_reason": "Not safe for direct stat mapping; requires manual review"
+    },
+    {
+      "patch_date": "2026-12-08",
       "hero": "Wuyang",
       "ability": null,
       "text": "Projectile explosion knockback removed.",
@@ -1762,6 +1801,19 @@
     },
     {
       "patch_date": "2026-12-08",
+      "hero": "Junkrat",
+      "ability": null,
+      "text": "Minimum explosion damage reduced from 55 to 50.",
+      "game_mode": "standard",
+      "status": "parsed_pending_validation",
+      "metric": "Minimum explosion damage",
+      "old_value": 55.0,
+      "new_value": 50.0,
+      "id": "9d4ccdb84e0dc38a",
+      "validation_reason": "Not safe for direct stat mapping; requires manual review"
+    },
+    {
+      "patch_date": "2026-12-08",
       "hero": "Ramattra",
       "ability": null,
       "text": "Bonus armor reduced from 225 to 175.",
@@ -1892,6 +1944,19 @@
     },
     {
       "patch_date": "2026-12-08",
+      "hero": "Orisa",
+      "ability": null,
+      "text": "Initial knockback on contact reduced from 18 to 12.",
+      "game_mode": "standard",
+      "status": "parsed_pending_validation",
+      "metric": "Initial knockback on contact",
+      "old_value": 18.0,
+      "new_value": 12.0,
+      "id": "97022d9e15ddedb2",
+      "validation_reason": "Not safe for direct stat mapping; requires manual review"
+    },
+    {
+      "patch_date": "2026-12-08",
       "hero": "Zarya",
       "ability": null,
       "text": "Degeneration rate increased from 2 to 2.25 energy per second.",
@@ -1928,6 +1993,19 @@
       "new_value": 800.0,
       "id": "95d3e5c408ac6ce9",
       "validation_reason": "Baseline 425 != documented old 1000; review history"
+    },
+    {
+      "patch_date": "2026-12-08",
+      "hero": "D.Mon",
+      "ability": null,
+      "text": "Base health reduced from 275 to 250.",
+      "game_mode": "standard",
+      "status": "parsed_pending_validation",
+      "metric": "Base health",
+      "old_value": 275.0,
+      "new_value": 250.0,
+      "id": "94daa009a0433e66",
+      "validation_reason": "Baseline 325 != documented old 275; review history"
     },
     {
       "patch_date": "2026-12-08",
@@ -1989,6 +2067,19 @@
       "new_value": 10.0,
       "id": "9075086ac08425c9",
       "validation_reason": "Not safe for direct stat mapping; requires manual review"
+    },
+    {
+      "patch_date": "2026-12-08",
+      "hero": "Reinhardt",
+      "ability": null,
+      "text": "Base health reduced from 325 to 300.",
+      "game_mode": "standard",
+      "status": "parsed_pending_validation",
+      "metric": "Base health",
+      "old_value": 325.0,
+      "new_value": 300.0,
+      "id": "8ff30399f33635ed",
+      "validation_reason": "Baseline 400 != documented old 325; review history"
     },
     {
       "patch_date": "2026-12-08",
@@ -3268,6 +3359,19 @@
     },
     {
       "patch_date": "2026-12-08",
+      "hero": "Wrecking Ball",
+      "ability": null,
+      "text": "Fireball damage decreased from 60 to 50.",
+      "game_mode": "standard",
+      "status": "parsed_pending_validation",
+      "metric": "Fireball damage",
+      "old_value": 60.0,
+      "new_value": 50.0,
+      "id": "412f5eba29107388",
+      "validation_reason": "Not safe for direct stat mapping; requires manual review"
+    },
+    {
+      "patch_date": "2026-12-08",
       "hero": "Winston",
       "ability": null,
       "text": "Swing damage reduced from 50 to 40.",
@@ -3414,6 +3518,19 @@
       "scope": "hero",
       "validation_reason": "Exact metric and baseline matched",
       "verified_at": "2026-12-08T19:44:52Z"
+    },
+    {
+      "patch_date": "2026-12-08",
+      "hero": "Venture",
+      "ability": null,
+      "text": "Minimum damage reduced from 55 to 50.",
+      "game_mode": "standard",
+      "status": "parsed_pending_validation",
+      "metric": "Minimum damage",
+      "old_value": 55.0,
+      "new_value": 50.0,
+      "id": "3adf42d11cca2f2f",
+      "validation_reason": "Not safe for direct stat mapping; requires manual review"
     },
     {
       "patch_date": "2026-12-08",
@@ -3956,6 +4073,19 @@
       "old_value": 4.0,
       "new_value": 3.0,
       "id": "1d23379499f4c4ff",
+      "validation_reason": "Not safe for direct stat mapping; requires manual review"
+    },
+    {
+      "patch_date": "2026-12-08",
+      "hero": "Illari",
+      "ability": null,
+      "text": "Minimum damage decreased from 25 to 15.",
+      "game_mode": "standard",
+      "status": "parsed_pending_validation",
+      "metric": "Minimum damage",
+      "old_value": 25.0,
+      "new_value": 15.0,
+      "id": "1cb365a404d70f75",
       "validation_reason": "Not safe for direct stat mapping; requires manual review"
     },
     {
@@ -4903,8 +5033,8 @@
       "validation_reason": "Not safe for direct stat mapping; requires manual review"
     }
   ],
-  "checked_at": "2026-12-23T17:51:12Z",
+  "checked_at": "2026-12-23T22:49:01Z",
   "source_url": "https://overwatch.blizzard.com/en-us/news/patch-notes/",
   "last_error": null,
-  "latest_seen_date": "2026-12-18"
+  "latest_seen_date": "2026-12-23"
 }
